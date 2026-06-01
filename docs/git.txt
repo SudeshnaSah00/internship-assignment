@@ -1,3 +1,16 @@
 1.What is Git?
+
+Answer: Git is an open-source, Distributed Version Control System (DVCS) designed to handle everything from small to very large projects with speed and efficiency.
+
 2.Why Git is used?
+Answer:Git is the industry standard for software development because it solves the chaos of managing code,Tracking Changes (Version History),Branching and Merging etc.
+
 3.Difference between git and github?
+Answer:Git is the tool; GitHub is a place where you store things made with that tool.
+
+Three git commands learned
+
+1. git init - Initialize a repository
+2. git add . - Stage all files
+3. git commit -m "message" - Save changes
+

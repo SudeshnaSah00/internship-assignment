@@ -1,0 +1,22 @@
+warning: in the working copy of 'docs/git.txt', LF will be replaced by CRLF the next time Git touches it
+[1mdiff --git a/docs/git.txt b/docs/git.txt[m
+[1mindex b02c2a6..1854dc6 100644[m
+[1m--- a/docs/git.txt[m
+[1m+++ b/docs/git.txt[m
+[36m@@ -1,3 +1,16 @@[m
+ 1.What is Git?[m
+[32m+[m
+[32m+[m[32mAnswer: Git is an open-source, Distributed Version Control System (DVCS) designed to handle everything from small to very large projects with speed and efficiency.[m
+[32m+[m
+ 2.Why Git is used?[m
+[32m+[m[32mAnswer:Git is the industry standard for software development because it solves the chaos of managing code,Tracking Changes (Version History),Branching and Merging etc.[m
+[32m+[m
+ 3.Difference between git and github?[m
+[32m+[m[32mAnswer:Git is the tool; GitHub is a place where you store things made with that tool.[m
+[32m+[m
+[32m+[m[32mThree git commands learned[m
+[32m+[m
+[32m+[m[32m1. git init - Initialize a repository[m
+[32m+[m[32m2. git add . - Stage all files[m
+[32m+[m[32m3. git commit -m "message" - Save changes[m
+[41m+[m
